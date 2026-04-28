@@ -1,0 +1,138 @@
+{
+  "app_name": "RF Toolbox Pro",
+  "bundle_id": "com.vibefactory.rf_toolbox_pro",
+  "app_store_title": "RF Toolbox Pro: Elite Calc",
+  "app_store_subtitle": "Stable, Ad-Free RF Utility",
+  "tagline": "The essential professional RF engineering calculator and utility tool.",
+  "target_users": "Professional RF engineers, electronics technicians, students, and advanced hobbyists seeking a reliable and precise utility for radio frequency calculations.",
+  "core_features": [
+    "Uninterrupted Workflow",
+    "Fast & Responsive Calculations",
+    "Essential Toolset Focus",
+    "Comprehensive RF Calculator Suite",
+    "Impedance Matching Tools"
+  ],
+  "differentiator": "Unlike 'Electronic Toolbox Pro', RF Toolbox Pro offers an uninterrupted workflow free from intrusive prompts and notifications, delivers fast and responsive calculations with unparalleled stability, and maintains a focused, essential toolset with a consistent UI, ensuring a professional and reliable experience.",
+  "aso_store_highlights": [
+    "\u2713 Experience an uninterrupted, prompt-free calculation environment.",
+    "\u2713 Enjoy rock-solid stability and lightning-fast responsiveness.",
+    "\u2713 Benefit from a focused, consistent, and indispensable toolset."
+  ],
+  "ui_style": {
+    "theme": "professional",
+    "primary_color": "#1C2E4A",
+    "secondary_color": "#3D4A5E",
+    "background_color": "#0D131A",
+    "font_style": "monospace",
+    "animations": "none"
+  },
+  "screens": [
+    {
+      "name": "HomeView",
+      "purpose": "Provides a minimalist dashboard for quick, categorized access to various RF calculation tools."
+    },
+    {
+      "name": "ResultView",
+      "purpose": "Displays calculation outputs clearly with large, readable numbers, relevant parameters, and units."
+    },
+    {
+      "name": "SettingsView",
+      "purpose": "Manages user preferences, unit selections, purchase restoration, and provides help documentation."
+    }
+  ],
+  "aso_keywords": [
+    "rf calculator",
+    "impedance matching",
+    "vswr",
+    "electronics pro",
+    "engineering tools",
+    "power conversion",
+    "filter design"
+  ],
+  "iap_pitch": "Unlock the full power of RF Toolbox Pro with a single, one-time purchase. Enjoy an ad-free experience, access to all premium calculation modules, and lifetime updates. No subscriptions, just professional utility.",
+  "admob_trigger": "Display interstitial ads between calculations for free users. Ads are removed permanently with the one-time purchase.",
+  "needs_ai_feature": false,
+  "ai_feature_description": "",
+  "web_slug": "rf-toolbox-pro-engineering-calculator",
+  "tool_category": "productivity",
+  "seo_title": "RF Toolbox Pro: Essential Engineering Calculator & Utility",
+  "seo_description": "RF Toolbox Pro: The stable, ad-free professional utility for RF engineers. Master VSWR, impedance matching, power conversion, and more with essential calculations.",
+  "seo_h1": "RF Toolbox Pro: The Professional RF Engineering Calculator",
+  "tool_inputs": [
+    {
+      "field": "frequency",
+      "label": "Frequency (Hz)",
+      "type": "number"
+    },
+    {
+      "field": "impedance",
+      "label": "Impedance (Ohms)",
+      "type": "number"
+    },
+    {
+      "field": "power_value",
+      "label": "Power Value (W or dBm)",
+      "type": "number"
+    }
+  ],
+  "tool_output_type": "table",
+  "stripe_plan": {
+    "free_credits": 0,
+    "remove_ads_price_usd": 7.99,
+    "pro_monthly_usd": 0,
+    "stripe_remove_ads_price_id": "price_1TR9JORoWZXxrh8fdTvoi31C",
+    "stripe_product_id": "prod_UPzHVxFVteumQ6"
+  },
+  "monetization_model": "iap_only",
+  "ai_api": {
+    "source": "none",
+    "api_hint": "No AI API needed.",
+    "cost_per_call_usd": 0.0
+  },
+  "monetization": {
+    "monetization_model": "iap_only",
+    "subscription_tiers": [],
+    "remove_ads_iap_price_usd": 7.99,
+    "free_tier_credits_per_month": 0,
+    "pricing_confidence": "high",
+    "competitor_price_range": "$5.99\u2013$12.99",
+    "reasoning": "The market data for similar 'RF Toolbox' and 'Electronic Toolbox' mobile apps predominantly shows one-time purchases ranging from $5.99 to $12.99, with a strong median at $7.99 for 'RF-Toolbox Pro'. Given the professional utility nature and lack of AI, a one-time purchase for the full, ad-free app is chosen at the market median to unlock all features."
+  },
+  "top_complaints": [
+    "The user experience is broken by intrusive, premature review prompts and excessive, unmanageable notifications.",
+    "The app's stability and responsiveness are broken by constant freezing, crashing, and significant delays during interactions.",
+    "The app's usability is broken by the removal of useful features, the introduction of unwanted new functionalities, and inconsistent user interface changes."
+  ],
+  "opportunity": {
+    "competition_score": 88.8,
+    "demand_score": 50.0,
+    "trend_multiplier": 1.0,
+    "total": 73.3,
+    "app_count": 14,
+    "avg_rating": 4.0,
+    "tier": "Base",
+    "idea": "rf toolbox is a professional engineering",
+    "scanned_at": "2026-04-24T08:48:14.550181+00:00",
+    "top_complaints": [],
+    "competitor_app_name": "Electronic Toolbox Pro",
+    "autocomplete": [],
+    "pain_points": [
+      "\ud83d\udc4e\ud83c\udffe\ud83d\ude33",
+      "Trying to search something important and the star box pops up in my way.  The review box needs to stop popping up 10 seconds after I open the app.  I can\u2019t enjoy the app if I haven\u2019t done anything with it yet!",
+      "I first installed this app because i liked edge on the desktop but this newest update is rebranding edge as an ai browser i don\u2019t care or want ai in my browser",
+      "Every time I back to a web of a PDF file\uff0cit rolls to the top page\uff0conly iPad happens so\uff0cplease fix to get a good review.\nNow it learn to break up, fun",
+      "I just want the regular Edge browser. This thing sucks",
+      "The functions is just removed. The function that you can swipe to close tab was working just fine but they just removed it for no resean. Also you lose some functions in keyboard menu I guess Microsoft just customized the keyboard so it loses the features and it\u2019s just disgusting.",
+      "Too many notifications! I didn\u2019t want nor ask for them!",
+      "Why does the location of things on the browser keep changing? It\u2019s hard to navigate. It\u2019s not helpful. If it\u2019s not broken don\u2019t fix it?",
+      "Will not stop the notifications",
+      "It keeps asking me to use my Microsoft authenticator app to login, but I can\u2019t log into my authenticator app because it requires me to use the authenticator app to login. It\u2019s an endless loop. I\u2019ve tried all the other methods to sign in, and it does not work.",
+      "High price, no good series with woke agendas, and no good moves or shows. We use to love being watching our shows and being about to watch the same things with your family across the county\nWas great. I\u2019l be canceling all",
+      "Literally doesn\u2019t let you search anything",
+      "Constant freezing and crashing since a recent update within the past month or so. Happens most frequently on news websites, anything that has an embedded pop up of any kind. The entire app needs to be closed and relaunched to get it to respond to touch",
+      "Sucks donkey",
+      "I\u2019ve been using Edge on my MacBook for a couple years and the Chrome app on my iPhone. I finally decided to standardize on one to get my shortcuts consistent across both of them. I decided I would switch my iPhone over to Edge. I\u2019m thinking I\u2019m going to go back. \n\nThere is a 3-5 second delay when starting the app before it will allow me to click into the search bar. Very annoying. I\u2019ve tried disabling everything and the delay doesn\u2019t go away. I guess I\u2019m going to switch back to Chrome. \n\nAm I the only one experiencing this? I would expect negative reviews from others if they were experiencing this annoying issue."
+    ],
+    "built_at": "2026-04-24T20:34:20.032817+00:00"
+  }
+}
